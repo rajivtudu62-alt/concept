@@ -1,0 +1,1186 @@
+/* ===================================================
+   CONCEPT ACADEMY
+   STUDENT DASHBOARD CSS
+   Part 1 : Reset + Variables + Sidebar + Topbar + Layout
+=================================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fc;
+    color:#1f2937;
+    overflow-x:hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eef2ff;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ===========================
+   ROOT VARIABLES
+=========================== */
+
+:root{
+
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+
+    --secondary:#0f172a;
+
+    --success:#10b981;
+    --warning:#f59e0b;
+    --danger:#ef4444;
+
+    --white:#ffffff;
+
+    --light:#f8fafc;
+
+    --border:#e5e7eb;
+
+    --text:#374151;
+
+    --shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:270px;
+    height:100vh;
+
+    background:
+    linear-gradient(
+    180deg,
+    #2563eb,
+    #0f3d99
+    );
+
+    color:white;
+
+    overflow-y:auto;
+
+    transition:var(--transition);
+
+    box-shadow:
+    5px 0 20px rgba(0,0,0,.18);
+
+    z-index:1000;
+
+}
+
+/* Logo */
+
+.logo{
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.15);
+
+}
+
+.logo img{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:white;
+
+    padding:6px;
+
+    object-fit:cover;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.logo h2{
+
+    margin-top:15px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.logo p{
+
+    margin-top:6px;
+
+    font-size:13px;
+
+    color:#dbeafe;
+
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+.menu{
+
+    padding:20px;
+
+}
+
+.menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px 16px;
+
+    margin-bottom:10px;
+
+    color:white;
+
+    font-size:15px;
+
+    border-radius:12px;
+
+    transition:var(--transition);
+
+}
+
+.menu a i{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+.menu a:hover{
+
+    background:
+    rgba(255,255,255,.15);
+
+    transform:translateX(6px);
+
+}
+
+.menu a.active{
+
+    background:white;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+
+.main{
+
+    margin-left:270px;
+
+    padding:30px;
+
+    transition:var(--transition);
+
+}
+
+/* ===========================
+   TOPBAR
+=========================== */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:white;
+
+    padding:22px 30px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:30px;
+
+}
+
+.topbar-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.topbar-left h2{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#111827;
+
+}
+
+.topbar-left span{
+
+    display:block;
+
+    color:#6b7280;
+
+    font-size:14px;
+
+    margin-top:5px;
+
+}
+
+.topbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+/* ===========================
+   ICON BUTTON
+=========================== */
+
+.icon-btn{
+
+    width:48px;
+    height:48px;
+
+    min-width:48px;
+    min-height:48px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:0;
+
+    border:none;
+    outline:none;
+
+    background:#f3f4f6;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    flex-shrink:0;
+
+    transition:var(--transition);
+
+}
+
+.icon-btn i{
+
+    font-size:18px;
+
+    line-height:1;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+.clock-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    background:#f3f4f6;
+    padding:10px 15px;
+    border-radius:30px;
+
+    min-height:48px;
+}
+
+.clock-box i{
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#1f2937;
+    color:#fff;
+
+    border-radius:50%;
+}
+
+.clock{
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+}
+@media(max-width:768px){
+
+    .topbar-right{
+        display:flex;
+        align-items:center;
+        gap:10px;
+        flex-wrap:wrap;
+    }
+
+    .clock-box{
+        width:100%;
+    }
+
+}
+.topbar-right{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (max-width:768px){
+
+    .topbar{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .topbar-right{
+        width:100%;
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .clock-box{
+        width:100%;
+        justify-content:center;
+    }
+
+    .logout-btn{
+        width:100%;
+        justify-content:center;
+    }
+}
+
+/* ===========================
+   PROFILE BUTTON
+=========================== */
+
+.profile-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#f8fafc;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+}
+
+.profile-btn img{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile-btn h4{
+
+    font-size:15px;
+
+    color:#111827;
+
+}
+
+.profile-btn small{
+
+    color:#6b7280;
+
+}
+
+/* ===========================
+   LOGOUT BUTTON
+=========================== */
+
+.logout-btn{
+
+    background:#ef4444;
+
+    color:white;
+
+    padding:12px 24px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.logout-btn:hover{
+
+    background:#dc2626;
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 8px 18px rgba(239,68,68,.25);
+
+}
+
+/* ===========================
+   PAGE TITLE
+=========================== */
+
+.page-title{
+
+    margin-bottom:25px;
+
+}
+
+.page-title h1{
+
+    font-size:32px;
+
+    color:#111827;
+
+}
+
+.page-title p{
+
+    color:#6b7280;
+
+    margin-top:6px;
+
+}
+/* ===================================================
+   PART 2 : DASHBOARD CARDS + PROFILE + NOTICE + TABLE
+=================================================== */
+
+/* ===========================
+   STATS GRID
+=========================== */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:25px;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+    position:relative;
+    overflow:hidden;
+    border-left:5px solid var(--primary);
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:5px;
+    background:linear-gradient(90deg,var(--primary),#60a5fa);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.card i{
+    font-size:42px;
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-size:18px;
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#6b7280;
+    font-size:15px;
+    word-break:break-word;
+}
+
+.card h2{
+    margin-top:12px;
+    font-size:34px;
+    color:var(--primary);
+    font-weight:700;
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#e5e7eb;
+    border-radius:30px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress-fill{
+    height:100%;
+    border-radius:30px;
+    background:linear-gradient(90deg,#10b981,#22c55e);
+    transition:width .8s ease;
+}
+
+/* ===========================
+   PROFILE + NOTICE GRID
+=========================== */
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+}
+
+/* ===========================
+   BOX DESIGN
+=========================== */
+
+.notice-box{
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:25px;
+    box-shadow:var(--shadow);
+}
+
+.notice-box h2{
+    margin-bottom:20px;
+    color:#111827;
+    font-size:24px;
+    border-bottom:2px solid #eef2ff;
+    padding-bottom:12px;
+}
+
+/* ===========================
+   PROFILE TABLE
+=========================== */
+
+.profile-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.profile-table tr{
+    transition:.25s;
+}
+
+.profile-table tr:hover{
+    background:#f8fafc;
+}
+
+.profile-table td{
+    padding:14px;
+    border-bottom:1px solid #edf2f7;
+    font-size:15px;
+}
+
+.profile-table td:first-child{
+    font-weight:600;
+    width:220px;
+    color:#374151;
+}
+
+.profile-table td:last-child{
+    color:#111827;
+}
+
+/* ===========================
+   NOTICE LIST
+=========================== */
+
+.notice-box ul{
+    margin:0;
+    padding:0;
+}
+
+.notice-box li{
+    list-style:none;
+    background:#f8fafc;
+    padding:14px 18px;
+    border-left:5px solid var(--primary);
+    border-radius:12px;
+    margin-bottom:14px;
+    transition:.3s;
+    color:#374151;
+    font-size:15px;
+}
+
+.notice-box li:hover{
+    transform:translateX(6px);
+    background:#eef4ff;
+}
+
+/* ===========================
+   GENERAL TABLE
+=========================== */
+
+.table-responsive{
+    width:100%;
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:var(--primary);
+}
+
+thead th{
+    color:#fff;
+    padding:15px;
+    text-align:left;
+    font-size:15px;
+    font-weight:600;
+}
+
+tbody td{
+    padding:14px;
+    border-bottom:1px solid #ececec;
+    font-size:14px;
+}
+
+tbody tr{
+    transition:.25s;
+}
+
+tbody tr:hover{
+    background:#f8fafc;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badge{
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.badge-success{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.badge-danger{
+    background:#fee2e2;
+    color:#b91c1c;
+}
+
+.badge-warning{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+/* ===========================
+   SECTION SPACING
+=========================== */
+
+.section{
+    margin-top:30px;
+}
+
+/* ===========================
+   FADE ANIMATION
+=========================== */
+
+.fade-up{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(35px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   CARD ICON CIRCLE
+=========================== */
+
+.icon-circle{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eef4ff;
+    margin-bottom:18px;
+}
+
+.icon-circle i{
+    margin:0;
+    font-size:32px;
+}
+
+/* ===========================
+   EMPTY NOTICE
+=========================== */
+
+.empty{
+    text-align:center;
+    color:#9ca3af;
+    padding:20px;
+    font-size:15px;
+}
+/* ===================================================
+   PART 3 : RESPONSIVE + MOBILE + ANIMATIONS
+=================================================== */
+
+/* ===========================
+   HAMBURGER MENU
+=========================== */
+
+.menu-toggle{
+    display:none;
+    width:48px;
+    height:48px;
+    border:none;
+    outline:none;
+    cursor:pointer;
+    border-radius:12px;
+    background:var(--primary);
+    color:#fff;
+    font-size:22px;
+    transition:var(--transition);
+}
+
+.menu-toggle:hover{
+    background:var(--primary-dark);
+}
+
+/* ===========================
+   SIDEBAR OVERLAY
+=========================== */
+
+.sidebar-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    z-index:998;
+}
+
+.sidebar-overlay.show{
+    opacity:1;
+    visibility:visible;
+}
+
+/* ===========================
+   SCROLL TO TOP
+=========================== */
+
+.scroll-top{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    z-index:999;
+}
+
+.scroll-top.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.scroll-top:hover{
+    transform:translateY(-5px);
+    background:var(--primary-dark);
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+.loader{
+    position:fixed;
+    inset:0;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.loader::after{
+    content:"";
+    width:55px;
+    height:55px;
+    border:6px solid #dbeafe;
+    border-top:6px solid var(--primary);
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* ===========================
+   FADE
+=========================== */
+
+.fade{
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+        left:-270px;
+    }
+
+    .sidebar.active{
+        left:0;
+    }
+
+    .main{
+        margin-left:0;
+        padding:20px;
+    }
+
+    .menu-toggle{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .topbar{
+        padding:18px;
+    }
+
+    .topbar-left h2{
+        font-size:22px;
+    }
+
+    .profile-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .topbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .topbar-right{
+        width:100%;
+        justify-content:space-between;
+    }
+
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .profile-table td{
+        display:block;
+        width:100%;
+        padding:10px;
+    }
+
+    .profile-table tr{
+        display:block;
+        margin-bottom:15px;
+        background:#fff;
+        border-radius:12px;
+        box-shadow:0 5px 10px rgba(0,0,0,.05);
+    }
+
+    .notice-box{
+        padding:18px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .logo img{
+        width:70px;
+        height:70px;
+    }
+
+    .logo h2{
+        font-size:20px;
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+    .main{
+        padding:15px;
+    }
+
+    .topbar-left h2{
+        font-size:20px;
+    }
+
+    .page-title h1{
+        font-size:24px;
+    }
+
+    .card h2{
+        font-size:28px;
+    }
+
+    .logout-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .profile-btn{
+        width:100%;
+        justify-content:center;
+    }
+
+}
+
+/* ===========================
+   UTILITIES
+=========================== */
+
+.text-center{
+    text-align:center;
+}
+
+.mt-10{margin-top:10px;}
+.mt-20{margin-top:20px;}
+.mt-30{margin-top:30px;}
+
+.mb-10{margin-bottom:10px;}
+.mb-20{margin-bottom:20px;}
+.mb-30{margin-bottom:30px;}
+
+.p-20{
+    padding:20px;
+}
+
+.rounded{
+    border-radius:var(--radius);
+}
+
+.shadow{
+    box-shadow:var(--shadow);
+}
+
+/* ===========================
+   DARK MODE READY
+=========================== */
+
+body.dark{
+    background:#0f172a;
+    color:#f8fafc;
+}
+
+body.dark .card,
+body.dark .topbar,
+body.dark .notice-box{
+    background:#1e293b;
+    color:#fff;
+}
+
+body.dark .profile-table td{
+    border-color:#334155;
+}
+
+body.dark .menu a.active{
+    background:#fff;
+    color:#2563eb;
+}
+
+body.dark .topbar-left h2,
+body.dark .notice-box h2,
+body.dark .profile-table td:last-child{
+    color:#fff;
+}
+
+body.dark .profile-table td:first-child,
+body.dark .card p{
+    color:#cbd5e1;
+}

@@ -1,0 +1,297 @@
+/* ==========================================
+   Google Font
+========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    min-height:100vh;
+    padding:40px 15px;
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.container{
+    max-width:800px;
+    margin:auto;
+}
+
+/* ==========================================
+   Card
+========================================== */
+
+.publish-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    animation:fadeIn .5s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+    opacity:0;
+    transform:translateY(20px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.card-header{
+
+    background:linear-gradient(135deg,#1565c0,#0d47a1);
+
+    color:#fff;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+.card-header h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+.card-header i{
+
+    margin-right:10px;
+
+}
+
+/* ==========================================
+   Body
+========================================== */
+
+.card-body{
+
+    padding:30px;
+
+}
+
+/* ==========================================
+   Form
+========================================== */
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#444;
+
+}
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    padding:13px 15px;
+
+    border:1px solid #d5d5d5;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.form-group input:focus,
+.form-group select:focus{
+
+    border-color:#1565c0;
+
+    box-shadow:0 0 8px rgba(21,101,192,.20);
+
+}
+
+/* ==========================================
+   Readonly
+========================================== */
+
+input[readonly]{
+
+    background:#eef4ff;
+
+    color:#1565c0;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.publish-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:linear-gradient(135deg,#1565c0,#0d47a1);
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.publish-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(13,71,161,.30);
+
+}
+
+/* ==========================================
+   Alerts
+========================================== */
+
+.success{
+
+    background:#d1e7dd;
+
+    color:#0f5132;
+
+    border-left:5px solid #198754;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+}
+
+.error{
+
+    background:#f8d7da;
+
+    color:#842029;
+
+    border-left:5px solid #dc3545;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.card-body{
+
+    padding:20px;
+
+}
+
+.card-header h2{
+
+    font-size:24px;
+
+}
+
+.publish-btn{
+
+    font-size:16px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+body{
+
+    padding:15px;
+
+}
+
+.card-header{
+
+    padding:15px;
+
+}
+
+.card-header h2{
+
+    font-size:20px;
+
+}
+
+.form-group input,
+.form-group select{
+
+    font-size:14px;
+
+    padding:12px;
+
+}
+
+.publish-btn{
+
+    padding:12px;
+
+}
+
+}
